@@ -332,3 +332,50 @@ $10^k\equiv 1\pmod m,$
 $10^k\equiv -1\pmod m,$
 то необходимо проверить делимость знакопеременной
 суммы этих групп.
+
+\subsubsection{Поворот вектора на угол}
+
+Поворот вектора в 2D
+\[
+\begin{pmatrix}
+x'\\y'
+\end{pmatrix}
+=
+\begin{pmatrix}
+\cos\varphi & -\sin\varphi\\
+\sin\varphi & \cos\varphi
+\end{pmatrix}
+\begin{pmatrix}
+x\\y
+\end{pmatrix}
+\]
+
+Поворот вектора в 3D вокруг оси X
+\[
+R_x(\varphi)=
+\begin{pmatrix}
+1&0&0\\
+0&\cos\varphi&-\sin\varphi\\
+0&\sin\varphi&\cos\varphi
+\end{pmatrix}
+\]
+
+Поворот вокруг оси Y
+\[
+R_y(\varphi)=
+\begin{pmatrix}
+\cos\varphi&0&\sin\varphi\\
+0&1&0\\
+-\sin\varphi&0&\cos\varphi
+\end{pmatrix}
+\]
+
+Поворот вокруг оси Z
+\[
+R_z(\varphi)=
+\begin{pmatrix}
+\cos\varphi&-\sin\varphi&0\\
+\sin\varphi&\cos\varphi&0\\
+0&0&1
+\end{pmatrix}
+\]
